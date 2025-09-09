@@ -1,4 +1,4 @@
-# Ajio Clone
+# FlipkartClone
 
 A full-stack e-commerce clone of Ajio, built using React, Redux Toolkit, Tailwind CSS, and Vite.  
 This project replicates core shopping features like product browsing, search, cart, wishlist, login/signup, and responsive UI.
